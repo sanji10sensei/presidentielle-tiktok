@@ -288,4 +288,14 @@ odoxa.fr
 lessurligneurs.eu
 youtube.com
 bsky.app
+upr.fr
+parti-animaliste.fr
+parti-socialiste.fr
+republicains.fr
+melenchon2027.fr
+programme.lafranceinsoumise.fr
+anasse2027.fr
+doc.parti.re
 ```
+
+Ajoutés le 10 décembre 2026 après la première collecte : variantes sans « www » vers lesquelles redirigent quatre sites de partis, et sites de campagne ou de programme des candidats (voir `rapports/rapport_run.md`).
