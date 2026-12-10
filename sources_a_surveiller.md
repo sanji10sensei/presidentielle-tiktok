@@ -288,4 +288,20 @@ odoxa.fr
 lessurligneurs.eu
 youtube.com
 bsky.app
+upr.fr
+parti-animaliste.fr
+parti-socialiste.fr
+republicains.fr
+melenchon2027.fr
+programme.lafranceinsoumise.fr
+anasse2027.fr
+doc.parti.re
+lafrancehumaniste.fr
+place-publique.eu
+les-patriotes.fr
+projet-socialiste.fr
+letempsduprojet.fr
+glucks2027.fr
 ```
+
+Ajoutés le 10 décembre 2026 après la première collecte : variantes sans « www » vers lesquelles redirigent quatre sites de partis, et sites de campagne ou de programme des candidats (voir `rapports/rapport_run.md`). Le 10 décembre, après la collecte n° 2 : `lafrancehumaniste.fr`, `place-publique.eu` (l'adresse `placepublique.eu` de la section 2 ne répond pas), `les-patriotes.fr`, `projet-socialiste.fr`, `letempsduprojet.fr`. Le 10 décembre, collecte n° 3 : `glucks2027.fr` (site de campagne de Raphaël Glucksmann).
