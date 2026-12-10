@@ -90,12 +90,64 @@ Observations :
 - **Glucksmann** : `projet-socialiste.fr` est le projet du Parti socialiste, pas celui du candidat : non utilisé. `letempsduprojet.fr` ne répond pas.
 - **Presse** : un nouvel essai d'ajout de `www.lefigaro.fr` par Claude a encore été refusé par le service des environnements. Le Monde a pu être ajouté par l'éditeur depuis les réglages : les autres titres de presse doivent passer par le même chemin.
 
+## Complément n° 2 : relance après ajout de la presse
+
+L'éditeur a ajouté 22 titres de presse à l'environnement. Même requête pour chaque candidat (« <nom> programme présidentielle 2027 propositions »), plus trois requêtes thématiques communes (logement, énergie, immigration) pour combler les thèmes manquants.
+
+### Accès réel aux titres de presse
+
+Être autorisé dans l'environnement ne suffit pas. Beaucoup de titres refusent les agents d'IA ou les robots. Ce refus est respecté, sans contournement.
+
+| titre | état | motif |
+|---|---|---|
+| Public Sénat, LCP, Sud Radio, Causeur | **utilisables** | pages lisibles, aucun refus des agents Claude dans `robots.txt` |
+| Le Monde, franceinfo, Le Figaro, BFMTV, L'Humanité, L'Opinion, L'Express, Le Parisien, Radio France, Mediapart | non utilisés | leur `robots.txt` interdit explicitement les agents de Claude (`Claude-User`, `ClaudeBot`, etc.) ; Le Monde répond aussi 402 |
+| RTL, La Croix, Valeurs actuelles | non utilisés | refusés par l'outil de recherche (« not accessible to our user agent ») : signal d'opposition de l'éditeur, appliqué par prudence |
+| Europe 1, Ouest-France, Libération, Les Échos, AFP, Le JDD, Le Point, Marianne, CNews | inaccessibles | 403 de la protection anti-robot (Cloudflare, Akamai, DataDome) : non contourné |
+
+Correction : la page de veille de franceinfo consultée lors de la collecte n° 1 relève d'un site qui interdit les agents de Claude. Elle ne sera plus consultée. Aucune position n'en provenait.
+
+### Veille d'officialisation
+
+La liste de LCP, mise à jour le 3 décembre 2026, ne signale aucune nouvelle officialisation dans les groupes B, C ou D. Marine Tondelier attend un vote des militants des Écologistes prévu le 13 décembre. Xavier Bertrand « devrait finalement dire ce qu'il en est d'ici la fin de l'année » : l'article non daté de franceinfo qui le disait « déclaré » est donc écarté. François Hollande prévoit d'attendre janvier.
+
+### Positions ajoutées (12, toutes en brouillon, niveau 2)
+
+Total en base : **40 positions et 21 sources, pour 12 candidats**. Chaque extrait a été vérifié automatiquement : il figure mot pour mot dans la page et fait 200 caractères au plus.
+
+| candidat | thème | résumé neutre | source |
+|---|---|---|---|
+| le-pen | retraites | Propose un départ à la retraite entre 60 et 62 ans, des règles d'acquisition des droits plus strictes et un pilier de capitalisation obligatoire. | Public Sénat, 17/11/2026 |
+| le-pen | logement | Propose de transformer des bureaux vacants en logements et de réserver en priorité les logements sociaux aux Français. | Public Sénat, 16/11/2026 (débat aux Restos du Cœur) |
+| le-pen | fiscalite | Propose une TVA à 0 % sur les produits de première nécessité et une fiscalité allégée sur l'énergie. | idem |
+| attal | retraites | Propose de supprimer l'âge légal de départ à la retraite et de centrer le système sur la durée de cotisation. | LCP, 16/09/2026 |
+| attal | logement | Propose une banque nationale pour le logement chargée de financer une partie de l'achat immobilier des ménages. | Public Sénat, 16/11/2026 |
+| attal | fiscalite | Propose de supprimer la CSG. | idem |
+| attal | immigration | Propose des quotas d'immigration de travail votés par le Parlement, sur proposition des partenaires sociaux. | Public Sénat, 30/05/2026 (premier meeting) |
+| retailleau | retraites | Propose un départ à la retraite à 65 ans et une part de capitalisation. | Public Sénat, 16/11/2026 |
+| retailleau | logement | Propose de simplifier les normes de construction pour augmenter l'offre de logements. | idem |
+| glucksmann | logement | Propose de relancer la construction de logements sociaux et de remettre sur le marché les logements vacants. | idem |
+| lisnard | retraites | Propose de porter l'âge de départ à la retraite à 65 ans. | Sud Radio (dépêche), 03/12/2026 |
+| philippe | logement | Propose de supprimer les frais de notaire pour le premier achat de résidence principale des moins de 35 ans. | Public Sénat, 18/11/2026 |
+
+Cas écartés ou à signaler :
+
+- **Le Pen** : la réforme des retraites est présentée par la candidate et chiffrée par le parti. L'extrait vient de la phrase qui résume ses propres annonces.
+- **Attal, retraites** : l'extrait de LCP contient une appréciation du journaliste (« une solution plus radicale »). Le résumé neutre ne la reprend pas. L'éditeur peut préférer la phrase du meeting du 30 mai (« il faut changer de système », Public Sénat), plus ancienne.
+- **Glucksmann, logement** : l'extrait commence par « Il ». La phrase précédente de l'article désigne sans ambiguïté « le candidat de Place publique ».
+- **Lisnard** : la suppression de la loi SRU n'est rapportée que par un maire tiers (« selon… »). Non insérée (doute sur l'attribution). Son programme définitif serait présenté en janvier, selon LCP.
+- **Riner** : « réduire l'écart entre le salaire net et le salaire brut » est trop vague pour la fiscalité. Non inséré.
+- **Roussel** : LCP (16/09/2026) indique qu'il « n'a pas encore dévoilé son programme en matière de retraites ». Seules ses positions de 2022 sont citées : non insérées.
+- **Polony** : les mesures publiées (salaires, production, école, Europe) sont hors des cinq thèmes.
+- **Arthaud, Asselineau, Dupont-Aignan, Lassalle** : seules des positions des campagnes 2017 ou 2022 sont disponibles. Non insérées (doute sur la date).
+- **Labib, Lalanne, Markovic** : candidature confirmée, aucune proposition sur les cinq thèmes dans les sources lisibles.
+
 ## Points à arbitrer par l'éditeur
 
 1. **Dates de publication de sources non datées** (champ obligatoire `publiee_le`) :
    - programme de Mélenchon (`melenchon2027.fr`) : pages non datées ; date retenue 7 novembre 2026, jour de la présentation officielle du programme (melenchon.fr) ;
    - programme de Kazib (`anasse2027.fr`) : page non datée ; date retenue 10 décembre 2026, jour de la consultation. Elle signifie « en ligne au plus tard ce jour ».
-2. **Déséquilibre de couverture** : Mélenchon a 5 positions, 12 candidats n'en ont aucune. Il reflète ce qui est publié et accessible, pas un choix éditorial. Les positions de 6 candidats viennent de résumés de presse (niveau 2) et non de leurs propres textes (niveau 1) : à garder en tête avant toute comparaison à l'écran.
+2. **Déséquilibre de couverture** : Après le complément n° 2 : Mélenchon et Villepin ont 5 positions, Attal, Glucksmann et Philippe 4. Neuf candidats n'en ont aucune (Arthaud, Asselineau, Dupont-Aignan, Labib, Lalanne, Lassalle, Markovic, Polony, Roussel). Il reflète ce qui est publié et accessible, pas un choix éditorial. Les positions de 6 candidats viennent de résumés de presse (niveau 2) et non de leurs propres textes (niveau 1) : à garder en tête avant toute comparaison à l'écran.
 3. **Une seule position par candidat et par thème** a été retenue (la mesure la plus centrale du texte), pour garder des comparaisons équilibrées. D'autres mesures existent dans les programmes de Mélenchon et de Kazib, par exemple les 200 000 logements publics par an ou les 100 % d'énergies renouvelables.
 
 ## Pages inaccessibles
@@ -110,6 +162,8 @@ Observations :
 - `les-patriotes.fr` : parti de Florian Philippot
 - `projet-socialiste.fr`, `letempsduprojet.fr` : projet du PS, liés depuis `parti-socialiste.fr`
 - Les résultats de recherche mettent en avant deux agrégateurs, `elyseescope.com` et `votons-2027.fr`. Les pages d'ÉlyséeScope sont génériques et parfois contradictoires : à ne pas ajouter. Les agrégateurs ne sont jamais des sources de niveau 1.
+
+- **Proposition pour la section 3 de `sources_a_surveiller.md`** (à décider par l'éditeur) : ajouter une colonne « lisible par la routine » qui distingue les titres utilisables (Public Sénat, LCP, Sud Radio, Causeur) de ceux qui refusent les agents d'IA ou bloquent les robots (voir le tableau du complément n° 2). La couverture presse repose aujourd'hui sur quatre titres, ce qui crée un biais de sources à surveiller.
 
 ## Contenus suspects
 
