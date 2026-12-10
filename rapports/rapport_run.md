@@ -68,6 +68,28 @@ Total en base : 22 positions et 13 sources. Chaque `extrait_court` a été véri
 | riner | retraites | Propose de réformer les retraites en conservant la répartition, sans exclure une part de capitalisation. | LCP, 10/11/2026 |
 | zemmour | immigration | Propose d'expulser les étrangers, y compris en situation régulière, après un an de chômage. | Public Sénat, 18/09/2026 |
 
+## Complément : relance après ajout de 6 domaines
+
+Domaines ajoutés (section 8 et environnement) : `lafrancehumaniste.fr`, `place-publique.eu`, `les-patriotes.fr`, `projet-socialiste.fr`, `letempsduprojet.fr`, et `glucks2027.fr` (site de campagne de Raphaël Glucksmann, trouvé sur `place-publique.eu`).
+
+6 positions ajoutées, toutes de niveau 1 (texte du candidat). Total en base : **28 positions et 16 sources, pour 9 candidats**.
+
+| candidat | thème | résumé neutre | source |
+|---|---|---|---|
+| de-villepin | logement | Propose une garantie locative universelle pour faciliter l'accès à la location dans le parc privé. | lafrancehumaniste.fr, programme « Réussir à nouveau », proposition 111 |
+| de-villepin | energie | Propose de garantir aux ménages et aux entreprises un prix avantageux de l'électricité. | idem, proposition 116 |
+| philippot | retraites | Propose de baisser l'âge de départ à la retraite après une sortie de l'Union européenne, si les Français le souhaitent. | les-patriotes.fr, « Projet pour la France », édition 2026-2027 (PDF) |
+| philippot | energie | Propose de quitter le marché européen de l'électricité pour revenir à des règles de prix nationales. | idem |
+| philippot | immigration | Propose de renvoyer les étrangers en situation irrégulière et d'exécuter les obligations de quitter le territoire. | idem |
+| glucksmann | energie | Propose de sortir des énergies fossiles en déployant massivement les énergies renouvelables et en maintenant le nucléaire. | glucks2027.fr, livret « Révolution écologique », 9 novembre 2026 (PDF) |
+
+Observations :
+
+- **Villepin** : son programme officiel est maintenant lisible directement. Ses positions sur les retraites, la fiscalité et l'immigration viennent encore de LCP (niveau 2) ; les propositions correspondantes du programme (par exemple 048, « passer de plus de 400 taxes à seulement neuf impôts », ou 162 sur le système de retraite) peuvent les remplacer si l'éditeur le préfère.
+- **Philippot** : le projet est un livret du parti Les Patriotes, édition 2026-2027, présenté comme le projet à porter en 2027. Date retenue : 1er septembre 2026 (mois de mise en ligne indiqué par l'adresse du fichier, jour inconnu).
+- **Glucksmann** : `projet-socialiste.fr` est le projet du Parti socialiste, pas celui du candidat : non utilisé. `letempsduprojet.fr` ne répond pas.
+- **Presse** : un nouvel essai d'ajout de `www.lefigaro.fr` par Claude a encore été refusé par le service des environnements. Le Monde a pu être ajouté par l'éditeur depuis les réglages : les autres titres de presse doivent passer par le même chemin.
+
 ## Points à arbitrer par l'éditeur
 
 1. **Dates de publication de sources non datées** (champ obligatoire `publiee_le`) :
