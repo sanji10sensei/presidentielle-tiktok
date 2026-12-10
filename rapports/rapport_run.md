@@ -1,72 +1,94 @@
-# Rapport d'exécution : première collecte d'essai, 9 décembre 2026
+# Rapport d'exécution : collecte n° 2, 10 décembre 2026
 
-Exécution manuelle, dans une session Claude Code, de `prompts/01_ingestion.md`. Environnement réseau : `presidentielle-tiktok` (52 domaines autorisés ; la presse écrite et les radios privées ont été refusées par le service des environnements, voir « Anomalies »).
+Exécution manuelle de `prompts/01_ingestion.md`, après l'ajout de 8 domaines à la section 8 (variantes sans « www » et sites de programme). Le rapport de la collecte n° 1 (9 décembre) reste consultable dans l'historique Git de ce fichier.
+
+Première exécution complète de l'étape 2 : recherche par nom pour chaque candidat sans programme trouvé, avec la même requête pour tous (« <nom> programme présidentielle 2027 propositions »), en ne lisant que les résultats situés sur un domaine de la section 8.
 
 ## En tête : veille d'officialisation
 
 | candidat | groupe | événement | source | suite proposée |
 |---|---|---|---|---|
-| Karim Bouamrane | B | **Retrait** de sa candidature le 3 décembre 2026, soutien à Raphaël Glucksmann | LCP, publié le 3 décembre 2026 : https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et | L'éditeur passe son statut à `retire` |
+| Karim Bouamrane | B | Retrait le 3 décembre 2026, soutien à Raphaël Glucksmann (déjà signalé le 9 décembre) | LCP, 3 décembre 2026 | L'éditeur passe son statut à `retire` |
 
-Aucune officialisation constatée dans les groupes B, C ou D.
-
-Cas douteux, non signalé comme officialisation : la page présidentielle de franceinfo cite Xavier Bertrand (groupe C) parmi les « personnalités [qui] se sont déjà déclarés candidats ». Ce texte n'est pas daté et semble ancien (il décrit une primaire de gauche déjà tranchée). L'article LCP mis à jour le 14 octobre 2026 dit seulement qu'il « assure qu'il en sera ». À vérifier par l'éditeur.
+Aucune nouvelle officialisation dans les groupes B, C ou D. Les pages de veille (LCP, franceinfo) n'ont pas été relues depuis le 9 décembre.
 
 ## Suivi des programmes (groupe A)
 
-Ordre alphabétique du slug. « Hors liste » : domaine absent de la section 8, donc non consulté (règle 4).
+« Hors liste » : domaine absent de la section 8, non consulté. Niveau : 1 = texte du candidat, 2 = presse de référence.
 
-| slug | programme trouvé | URL | date | positions en brouillon | observation |
-|---|---|---|---|---|---|
-| arthaud | non | | | 0 | Site accessible ; aucune page programme 2027 repérée ; `/presidentielle-2027` renvoie 404 |
-| asselineau | non | | | 0 | `www.upr.fr` redirige vers `upr.fr`, hors liste |
-| attal | non | | | 0 | `parti-renaissance.fr` renvoie vers des documents de conventions du parti sur `doc.parti.re` (hors liste) ; ce ne sont pas des propositions du candidat |
-| de-villepin | non | | | 0 | Site et parti `a_decouvrir` |
-| dupont-aignan | oui, douteux | https://www.debout-la-france.fr/notre-projet/ | publié 2022, modifié 2024 à 2026 selon les pages | 0 | Projet du parti, rédigé en 2022 (chiffres de 2019) ; pas d'indication qu'il s'agit du programme 2027. **Non inséré** (doute sur la date et le sens, CLAUDE.md) |
-| glucksmann | non | | | 0 | `www.placepublique.eu` : pas de réponse ; `www.parti-socialiste.fr` redirige vers `parti-socialiste.fr`, hors liste |
-| kazib | non | | | 0 | Articles de candidature sur `revolutionpermanente.fr`, sans mesure sur les cinq thèmes ; site de campagne `anasse2027.fr` hors liste |
-| labib | non | | | 0 | Site `a_decouvrir` |
-| lalanne | non | | | 0 | Site `a_decouvrir` |
-| lassalle | non | | | 0 | Site `a_decouvrir` |
-| le-pen | non | | | 0 | `rassemblementnational.fr` propose des programmes de 2024 (législatives, européennes) et un contre-budget 2026 du groupe parlementaire : pas un programme présidentiel 2027 du candidat. **Non inséré** (doute sur l'attribution et la date) |
-| lisnard | non | | | 0 | Site `a_decouvrir` |
-| markovic | non | | | 0 | `www.parti-animaliste.fr` redirige vers `parti-animaliste.fr`, hors liste |
-| melenchon | partiel | https://melenchon.fr/2026/11/07/grand-meeting-du-bourget-notre-programme-de-gouvernement/ | 7 novembre 2026 | energie : 1 | Discours de présentation du programme. Le programme complet est sur `melenchon2027.fr` et `programme.lafranceinsoumise.fr`, hors liste |
-| philippe | non | | | 0 | `horizonsleparti.fr` accessible, aucun lien programme |
-| philippot | non | | | 0 | Site `a_decouvrir` |
-| polony | non | | | 0 | Site `a_decouvrir` |
-| retailleau | non | | | 0 | `www.republicains.fr` redirige vers `republicains.fr`, hors liste |
-| riner | non | | | 0 | Site `a_decouvrir` |
-| roussel | non | | | 0 | `www.pcf.fr` renvoie 403 (protection anti-robot) ; non contourné |
-| zemmour | non | | | 0 | Site et parti `a_decouvrir` |
-
-## Positions ajoutées (statut brouillon)
-
-| id | candidat | thème | résumé neutre | source |
+| slug | programme trouvé | source utilisée | positions en brouillon | observation |
 |---|---|---|---|---|
-| 1 | melenchon | energie | Propose d'abandonner le programme de construction de nouveaux réacteurs nucléaires et d'en consacrer les financements aux énergies renouvelables. | source 1, melenchon.fr, 7 novembre 2026, niveau 1 |
+| arthaud | non | | 0 | Rien sur le site, rien sur les domaines autorisés |
+| asselineau | non | | 0 | `upr.fr/notre-programme` : « Notre programme présidentiel 2027 sera publié prochainement » |
+| attal | non | | 0 | Documents de conventions du parti sur `doc.parti.re`, pas des propositions du candidat ; la seule source autorisée (Touteleurope) traite de l'Europe, hors des cinq thèmes |
+| de-villepin | oui, via la presse | LCP, 28 août et 20 novembre 2026 (niveau 2) | retraites, fiscalite, immigration | Programme de 258 propositions publié le 20 novembre sur `lafrancehumaniste.fr`, hors liste |
+| dupont-aignan | douteux | | 0 | Projet du parti daté de 2022 : non inséré (doute sur la date et le sens) |
+| glucksmann | oui, via la presse | Public Sénat, 24 août 2026 (niveau 2) | retraites, fiscalite, immigration | Le site de Place publique semble être `place-publique.eu` (avec tiret), alors que la liste indique `placepublique.eu`, qui ne répond pas |
+| kazib | oui | https://anasse2027.fr/programme (niveau 1, non daté) | retraites, logement, energie, immigration | Aucune mesure fiscale précise |
+| labib | non | | 0 | Seulement des agrégateurs hors liste |
+| lalanne | non | | 0 | Aucun résultat |
+| lassalle | non | | 0 | Aucun résultat |
+| le-pen | non | | 0 | Documents du RN de 2024 ; articles de Public Sénat sur « l'essentiel du programme » datant de 2022 : non insérés |
+| lisnard | non | | 0 | Articles détaillés seulement sur des domaines hors liste ou refusés (Europe 1) |
+| markovic | oui | https://parti-animaliste.fr/mira-markovic-2027 | 0 | Candidature monothématique (condition animale) : aucune position sur les cinq thèmes |
+| melenchon | oui | https://melenchon2027.fr/programme/livre/ (niveau 1) | retraites, logement, energie, fiscalite, immigration | `programme_url` renseigné |
+| philippe | oui, via la presse | Public Sénat, 18 novembre 2026 (niveau 2) | retraites, energie, fiscalite, immigration | « Volume 1 » du programme (142 propositions), texte officiel non trouvé sur un domaine autorisé |
+| philippot | non | | 0 | Site `les-patriotes.fr` hors liste |
+| polony | non | | 0 | Candidature annoncée sur France Inter le 14 octobre (selon la presse) ; aucun programme publié |
+| retailleau | partiel | republicains.fr, 26 août 2026 (niveau 1, entretien) | fiscalite | La page « Nos propositions » est celle du parti, pas du candidat : non utilisée. L'article sur les retraites ne contient que des vidéos |
+| riner | partiel, via la presse | LCP, 10 novembre 2026 (niveau 2) | retraites | Programme annoncé « prochainement » |
+| roussel | non | | 0 | `www.pcf.fr` bloque les robots (403) ; l'article de Public Sénat sur ses « 180 propositions » date de 2022 : non inséré |
+| zemmour | partiel, via la presse | Public Sénat, 18 septembre 2026 (niveau 2) | immigration | Aucun programme 2027 publié selon les sources consultées |
 
-Le discours contient d'autres passages sur les thèmes (retraite, prix de l'électricité, SMIC), formulés comme des critiques d'adversaires ou sans mesure précise : non extraits.
+## Positions ajoutées (21, toutes en brouillon)
+
+Total en base : 22 positions et 13 sources. Chaque `extrait_court` a été vérifié automatiquement : il figure mot pour mot dans le texte de la page et fait 200 caractères au plus.
+
+| candidat | thème | résumé neutre | source |
+|---|---|---|---|
+| de-villepin | retraites | Propose de préparer une réforme des retraites par une commission d'experts et de citoyens, une conférence sociale et une convention citoyenne, puis un débat parlementaire et un référendum en avril 2028. | LCP, 20/11/2026 |
+| de-villepin | fiscalite | Propose de supprimer toutes les niches fiscales et sociales, de ramener le système fiscal à neuf grands impôts et de refondre la CSG. | LCP, 28/08/2026 |
+| de-villepin | immigration | Propose de fonder la politique migratoire sur un livre blanc de l'immigration, préparé avec des experts, les partenaires sociaux, une convention citoyenne et le Parlement, puis traduit dans une loi de programmation pluriannuelle. | LCP, 20/11/2026 |
+| glucksmann | retraites | Propose des départs à la retraite plus précoces pour les carrières hachées et les métiers difficiles, et plus tardifs pour les personnes à l'espérance de vie en bonne santé plus longue. | Public Sénat, 24/08/2026 |
+| glucksmann | fiscalite | Propose de taxer les 1 % des plus gros héritages pour financer une hausse du salaire net. | Public Sénat, 24/08/2026 |
+| glucksmann | immigration | Propose une convention citoyenne sur l'immigration, dont les propositions seraient soumises au Parlement. | Public Sénat, 24/08/2026 |
+| kazib | retraites | Propose la retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans condition de durée de cotisation. | anasse2027.fr |
+| kazib | logement | Propose d'exproprier les logements vides et de plafonner et geler les loyers. | anasse2027.fr |
+| kazib | energie | Propose d'exproprier les entreprises de l'énergie, avec les autres secteurs stratégiques, et de les placer sous le contrôle de leurs salariés. | anasse2027.fr |
+| kazib | immigration | Propose de régulariser tous les sans-papiers et d'instaurer la liberté de circulation et d'installation. | anasse2027.fr |
+| melenchon | retraites | Propose d'abroger le report de l'âge de départ à 64 ans, puis de rétablir la retraite à 60 ans à taux plein avec 40 annuités de cotisation. | melenchon2027.fr |
+| melenchon | logement | Propose de geler les loyers, puis d'étendre leur encadrement à tout le territoire, à la baisse dans les grandes villes. | melenchon2027.fr |
+| melenchon | fiscalite | Propose un barème de l'impôt sur le revenu à 14 tranches, contre 5 actuellement. | melenchon2027.fr |
+| melenchon | immigration | Propose de régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers. | melenchon2027.fr |
+| philippe | retraites | Propose de porter l'âge de départ à la retraite à 65 ans et la durée de cotisation à 45 ans. | Public Sénat, 18/11/2026 |
+| philippe | energie | Propose de construire 8 réacteurs nucléaires en plus des 6 déjà annoncés, soit 14 au total. | Public Sénat, 18/11/2026 |
+| philippe | fiscalite | Propose de réduire les impôts de production de 50 milliards d'euros, financés par une baisse équivalente des aides aux entreprises. | Public Sénat, 18/11/2026 |
+| philippe | immigration | Propose de diviser par deux le nombre de titres de séjour délivrés et un moratoire sur le regroupement familial. | Public Sénat, 18/11/2026 |
+| retailleau | fiscalite | S'engage à baisser les impôts de succession. | republicains.fr, 26/08/2026 |
+| riner | retraites | Propose de réformer les retraites en conservant la répartition, sans exclure une part de capitalisation. | LCP, 10/11/2026 |
+| zemmour | immigration | Propose d'expulser les étrangers, y compris en situation régulière, après un an de chômage. | Public Sénat, 18/09/2026 |
+
+## Points à arbitrer par l'éditeur
+
+1. **Dates de publication de sources non datées** (champ obligatoire `publiee_le`) :
+   - programme de Mélenchon (`melenchon2027.fr`) : pages non datées ; date retenue 7 novembre 2026, jour de la présentation officielle du programme (melenchon.fr) ;
+   - programme de Kazib (`anasse2027.fr`) : page non datée ; date retenue 10 décembre 2026, jour de la consultation. Elle signifie « en ligne au plus tard ce jour ».
+2. **Déséquilibre de couverture** : Mélenchon a 5 positions, 12 candidats n'en ont aucune. Il reflète ce qui est publié et accessible, pas un choix éditorial. Les positions de 6 candidats viennent de résumés de presse (niveau 2) et non de leurs propres textes (niveau 1) : à garder en tête avant toute comparaison à l'écran.
+3. **Une seule position par candidat et par thème** a été retenue (la mesure la plus centrale du texte), pour garder des comparaisons équilibrées. D'autres mesures existent dans les programmes de Mélenchon et de Kazib, par exemple les 200 000 logements publics par an ou les 100 % d'énergies renouvelables.
 
 ## Pages inaccessibles
 
 - `www.pcf.fr` : 403 (anti-robot, non contourné)
-- `www.placepublique.eu` : aucune réponse
-- `www.upr.fr`, `www.parti-animaliste.fr`, `www.parti-socialiste.fr`, `www.republicains.fr` : redirection vers le domaine sans « www », non autorisé
+- `www.placepublique.eu` : aucune réponse (domaine probablement erroné, voir ci-dessous)
 
-## Anomalies
+## Anomalies et domaines à ajouter (proposition)
 
-1. **Domaines manquants dans la section 8** (à ajouter par l'éditeur dans `sources_a_surveiller.md`, puis dans l'environnement) :
-   - variantes sans « www » : `upr.fr`, `parti-animaliste.fr`, `parti-socialiste.fr`, `republicains.fr` ;
-   - sites de campagne et de programme : `melenchon2027.fr`, `programme.lafranceinsoumise.fr`, `anasse2027.fr`, et `doc.parti.re` (documents de Renaissance).
-2. **Presse refusée par le service des environnements** : Le Monde (avec et sans « www »), Radio France, le site principal de l'AFP, et les lots contenant les autres quotidiens, hebdomadaires et radios privées. Raison non communiquée. La veille repose donc sur franceinfo, LCP, Public Sénat, AFP Factuel et les sources institutionnelles.
-3. **Procédure incomplète pour les candidats `a_decouvrir`** : la recherche sur le nom du candidat limitée aux domaines de la section 8 (étape 2) n'a pas été faite pendant cet essai. Douze candidats n'ont donc été cherchés que par le site de leur parti, ou pas du tout.
-4. `programme_url` n'a été renseigné pour aucun candidat : aucun document de programme complet n'a été lu sur un domaine autorisé.
+- `lafrancehumaniste.fr` : programme officiel de Dominique de Villepin
+- `place-publique.eu` : site probable de Place publique (à vérifier, à substituer à `placepublique.eu`)
+- `les-patriotes.fr` : parti de Florian Philippot
+- `projet-socialiste.fr`, `letempsduprojet.fr` : projet du PS, liés depuis `parti-socialiste.fr`
+- Les résultats de recherche mettent en avant deux agrégateurs, `elyseescope.com` et `votons-2027.fr`. Les pages d'ÉlyséeScope sont génériques et parfois contradictoires : à ne pas ajouter. Les agrégateurs ne sont jamais des sources de niveau 1.
 
 ## Contenus suspects
 
 Aucun ordre adressé à Claude n'a été trouvé dans les pages lues.
-
-## Comptes découverts
-
-Voir `rapports/comptes_decouverts.md`.
